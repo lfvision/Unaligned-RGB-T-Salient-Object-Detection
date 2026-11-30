@@ -5,9 +5,11 @@ Official PyTorch implementation of the paper: **"Uncertainty-Aware Modality Fusi
 ---
 
 ## 📢 News
+
 * **[2026.03]** 🎉 Accepted by CVPR 2026.
 * **[2026.05]** We release a refactored codebase that is cleaner, lighter, easier to use, and achieves better performance: [Code](https://github.com/zitalk/UMFNet).
 * **[2026.05]** [[Result链接]](https://pan.baidu.com/s/1AKh-2xs5YKtkQhgrFn2DTQ?pwd=TJUT) 提取码: TJUT
+* **[2026.11]** Corrected Table 3 and Table 4. The main conclusions remain unchanged.
 ---
 
 ## 📊 Dataset Preparation
@@ -46,6 +48,27 @@ data/
 │   ├── UVT20K/
 │   ├── DUTLF-V2/
 │   └──
+```
+
+## 4. Errata
+
+We identified numerical reporting errors in Table 3 of our CVPR 2026 paper, *Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection*, during the preparation of the experimental table. We have rechecked the original experimental records and provide the corrected ablation results below.
+
+| Method | UVT20K Sα | UVT20K ES | UVT20K Fw | UVT2000 Sα | UVT2000 ES | UVT2000 Fw |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 0.789 | 0.806 | 0.691 | 0.765 | 0.800 | 0.598 |
+| w/o CGM | 0.886 | 0.913 | 0.827 | 0.829 | 0.843 | 0.689 |
+| w/o UAM | 0.887 | 0.913 | 0.829 | 0.834 | 0.846 | 0.697 |
+| w/o DKL | 0.879 | 0.905 | 0.816 | 0.826 | 0.839 | 0.681 |
+| w/o Conf | 0.883 | 0.909 | 0.821 | 0.819 | 0.825 | 0.668 |
+| w/o CAM | 0.881 | 0.907 | 0.816 | 0.816 | 0.824 | 0.661 |
+| w/o SAM | 0.885 | 0.909 | 0.823 | 0.821 | 0.830 | 0.673 |
+| w/o Lbd | 0.880 | 0.910 | 0.818 | 0.821 | 0.834 | 0.675 |
+| UMFNet | **0.890** | **0.918** | **0.836** | **0.837** | **0.855** | **0.708** |
+
+The corrected results consistently demonstrate the effectiveness of the proposed components. These corrections do not affect the proposed methodology, the main comparative results reported in Table 1, or the main conclusions of the paper.
+We apologize for the reporting errors and any confusion they may have caused.
+
 ...
 
 
