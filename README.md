@@ -52,7 +52,9 @@ data/
 
 ## 4. Errata
 
-We identified numerical reporting errors in Table 3 of our CVPR 2026 paper, *Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection*, during the preparation of the experimental table. We have rechecked the original experimental records and provide the corrected ablation results below.
+We identified numerical reporting errors in Tables 3 and 4 of our CVPR 2026 paper, *Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection*, during the preparation of the experimental tables. We have rechecked the experimental records and provide the corrected ablation results below.
+
+**Table 3. Ablation studies of the proposed components.**
 
 | Method | UVT20K Sα | UVT20K ES | UVT20K Fw | UVT2000 Sα | UVT2000 ES | UVT2000 Fw |
 |---|---:|---:|---:|---:|---:|---:|
@@ -66,9 +68,19 @@ We identified numerical reporting errors in Table 3 of our CVPR 2026 paper, *Unc
 | w/o Lbd | 0.880 | 0.910 | 0.818 | 0.821 | 0.834 | 0.675 |
 | UMFNet | **0.890** | **0.918** | **0.836** | **0.837** | **0.855** | **0.708** |
 
-The corrected results consistently demonstrate the effectiveness of the proposed components. These corrections do not affect the proposed methodology, the main comparative results reported in Table 1, or the main conclusions of the paper.
-We apologize for the reporting errors and any confusion they may have caused.
+**Table 4. Ablation studies of different fusion layers.**
 
+| Fusion Layers | UVT20K Sα | UVT20K ES | UVT20K Fw | UVT2000 Sα | UVT2000 ES | UVT2000 Fw |
+|---|---:|---:|---:|---:|---:|---:|
+| 1, 2, 3, 4 | 0.868 | 0.903 | 0.792 | 0.820 | 0.846 | 0.662 |
+| 2, 3, 4 | 0.856 | 0.889 | 0.768 | 0.797 | 0.824 | 0.633 |
+| 3, 4 | 0.777 | 0.810 | 0.653 | 0.744 | 0.773 | 0.557 |
+| 1, 2, 3 | 0.880 | 0.912 | 0.811 | 0.816 | 0.829 | 0.652 |
+| 1, 2 | **0.890** | **0.918** | **0.836** | **0.837** | **0.855** | **0.708** |
+
+The corrected results consistently demonstrate the effectiveness of the proposed components and support the choice of fusion at the first two layers. These corrections do not affect the proposed methodology, the main comparative results reported in Table 1, or the main conclusions of the paper.
+
+We apologize for the reporting errors and any confusion they may have caused.
 
 
 
