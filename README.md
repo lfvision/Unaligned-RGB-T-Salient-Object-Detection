@@ -80,8 +80,6 @@ We identified numerical reporting errors in Tables 3 and 4 of our CVPR 2026 pape
 
 The corrected results consistently demonstrate the effectiveness of the proposed components and support the choice of fusion at the first two layers. These corrections do not affect the proposed methodology, the main comparative results reported in Table 1, or the main conclusions of the paper.
 
-We apologize for the reporting errors and any confusion they may have caused.
-
 
 
 
