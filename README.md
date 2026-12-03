@@ -1,7 +1,7 @@
 # Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection (CVPR 2026)
 
 Official PyTorch implementation of the paper: **"Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection"**.
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXX-b31b1b.svg)](https://arxiv.org/abs/xxx.xxx)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.00898-b31b1b.svg)]([https://arxiv.org/abs/2612.00898])
 ---
 
 ## 📢 News
@@ -9,7 +9,7 @@ Official PyTorch implementation of the paper: **"Uncertainty-Aware Modality Fusi
 * **[2026.03]** 🎉 Accepted by CVPR 2026.
 * **[2026.05]** We release a refactored codebase that is cleaner, lighter, easier to use, and achieves better performance: [Code](https://github.com/zitalk/UMFNet).
 * **[2026.05]** [[Result链接]](https://pan.baidu.com/s/1AKh-2xs5YKtkQhgrFn2DTQ?pwd=TJUT) 提取码: TJUT
-* **[2026.11]** Corrected Tables 3 and 4. [Updated PDF](https://arxiv.org/pdf/2503.XXX).
+* **[2026.11]** Corrected Tables 3 and 4. [Updated PDF](https://arxiv.org/abs/2612.00898).
 ---
 
 ## 📊 Dataset Preparation
